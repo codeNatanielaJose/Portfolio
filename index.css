@@ -1,0 +1,44 @@
+margin{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+}
+body{
+    background-color: bisque;
+}
+.principal{
+    margin: 12px;
+    padding: 12px;
+    background-color: aquamarine;
+}
+.principaln{
+    display: block;
+     justify-content: center;
+    background-color: none;
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+}
+.n{
+    display: flex;
+    justify-content: center;
+    text-decoration: none;
+    
+    color: black;
+}
+.s{
+    margin: 12px;
+    padding: 12px;
+    background-color: silver;
+}
+.d{
+    text-decoration: none;
+    background-color: bisque;
+    padding: 12px ;
+    color:black ;
+}
+.o{
+    display: block;
+    color: black;
+    text-decoration: none;
+}
